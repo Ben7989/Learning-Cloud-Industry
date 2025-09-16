@@ -1,39 +1,26 @@
-# Learning-Cloud-Industry
-Reason &amp; Purpose for build up the skill as Cloud Architecture
-Python learning curve:
-基礎核心（一定要學）
+Python learning curve
 
+Foundamental:
 Python Intro → Python Functions
-
 Python Variables, Data Types, Numbers, Strings, Booleans
-
 Python Operators（特別是比較/邏輯）
-
 Python If...Else, For Loops, While Loops
-
 Python Functions, Lambda（淺學即可）
-
 Python Lists, Tuples, Sets, Dictionaries
-
 Python Try...Except（錯誤處理）
-
 Python Modules, PIP（套件安裝）
 
-實用技能（和雲端、自動化高度相關）
+Pratical Skill - related with clould industry
+Python File Handling（Code/read function)
+Python JSON（API feeback action)
+Python User Input（Basic interaction）
+Python VirtualEnv（Enviroment Management)
 
-Python File Handling（讀寫檔案）
+Optional:
 
-Python JSON（API 回傳常用）
+Requests Module（call API）
 
-Python User Input（基礎互動）
-
-Python VirtualEnv（環境管理）
-
-加分技能（進入雲端後會用到）
-
-Requests Module（呼叫 API）
-
-Math Module（數學計算，基礎就好）
+Math Module（methmatical calculation）
 
 Python Date/Time（常用在排程、日誌處理）
 
